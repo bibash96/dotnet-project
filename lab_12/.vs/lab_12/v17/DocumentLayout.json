@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BIBASH\\Desktop\\C SHARP\\lab_12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AB14B-B3A6-474A-B37B-45EFDC374E3E}|lab_12\\lab_12.csproj|c:\\users\\bibash\\desktop\\c sharp\\lab_12\\lab_12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AB14B-B3A6-474A-B37B-45EFDC374E3E}|lab_12\\lab_12.csproj|solutionrelative:lab_12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\BIBASH\\Desktop\\C SHARP\\lab_12\\lab_12\\Program.cs",
+              "RelativeDocumentMoniker": "lab_12\\Program.cs",
+              "ToolTip": "C:\\Users\\BIBASH\\Desktop\\C SHARP\\lab_12\\lab_12\\Program.cs",
+              "RelativeToolTip": "lab_12\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T17:28:01.91Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

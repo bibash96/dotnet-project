@@ -1,0 +1,7 @@
+C:\Users\BIBASH\Desktop\C SHARP\iNhertance\iNhertance\bin\Debug\iNhertance.exe.config
+C:\Users\BIBASH\Desktop\C SHARP\iNhertance\iNhertance\bin\Debug\iNhertance.exe
+C:\Users\BIBASH\Desktop\C SHARP\iNhertance\iNhertance\bin\Debug\iNhertance.pdb
+C:\Users\BIBASH\Desktop\C SHARP\iNhertance\iNhertance\obj\Debug\iNhertance.csproj.AssemblyReference.cache
+C:\Users\BIBASH\Desktop\C SHARP\iNhertance\iNhertance\obj\Debug\iNhertance.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\Desktop\C SHARP\iNhertance\iNhertance\obj\Debug\iNhertance.exe
+C:\Users\BIBASH\Desktop\C SHARP\iNhertance\iNhertance\obj\Debug\iNhertance.pdb

@@ -1,0 +1,7 @@
+C:\Users\BIBASH\Desktop\C SHARP\stack\stack\bin\Debug\stack.exe.config
+C:\Users\BIBASH\Desktop\C SHARP\stack\stack\bin\Debug\stack.exe
+C:\Users\BIBASH\Desktop\C SHARP\stack\stack\bin\Debug\stack.pdb
+C:\Users\BIBASH\Desktop\C SHARP\stack\stack\obj\Debug\stack.csproj.AssemblyReference.cache
+C:\Users\BIBASH\Desktop\C SHARP\stack\stack\obj\Debug\stack.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\Desktop\C SHARP\stack\stack\obj\Debug\stack.exe
+C:\Users\BIBASH\Desktop\C SHARP\stack\stack\obj\Debug\stack.pdb

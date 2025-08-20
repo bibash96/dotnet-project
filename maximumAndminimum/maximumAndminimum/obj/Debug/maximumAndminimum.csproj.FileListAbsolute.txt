@@ -1,0 +1,7 @@
+C:\Users\BIBASH\source\repos\maximumAndminimum\maximumAndminimum\bin\Debug\maximumAndminimum.exe.config
+C:\Users\BIBASH\source\repos\maximumAndminimum\maximumAndminimum\bin\Debug\maximumAndminimum.exe
+C:\Users\BIBASH\source\repos\maximumAndminimum\maximumAndminimum\bin\Debug\maximumAndminimum.pdb
+C:\Users\BIBASH\source\repos\maximumAndminimum\maximumAndminimum\obj\Debug\maximumAndminimum.csproj.AssemblyReference.cache
+C:\Users\BIBASH\source\repos\maximumAndminimum\maximumAndminimum\obj\Debug\maximumAndminimum.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\source\repos\maximumAndminimum\maximumAndminimum\obj\Debug\maximumAndminimum.exe
+C:\Users\BIBASH\source\repos\maximumAndminimum\maximumAndminimum\obj\Debug\maximumAndminimum.pdb

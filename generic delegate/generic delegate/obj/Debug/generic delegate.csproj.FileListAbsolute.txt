@@ -1,0 +1,7 @@
+C:\Users\BIBASH\Desktop\C SHARP\generic delegate\generic delegate\bin\Debug\generic delegate.exe.config
+C:\Users\BIBASH\Desktop\C SHARP\generic delegate\generic delegate\bin\Debug\generic delegate.exe
+C:\Users\BIBASH\Desktop\C SHARP\generic delegate\generic delegate\bin\Debug\generic delegate.pdb
+C:\Users\BIBASH\Desktop\C SHARP\generic delegate\generic delegate\obj\Debug\generic delegate.csproj.AssemblyReference.cache
+C:\Users\BIBASH\Desktop\C SHARP\generic delegate\generic delegate\obj\Debug\generic delegate.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\Desktop\C SHARP\generic delegate\generic delegate\obj\Debug\generic delegate.exe
+C:\Users\BIBASH\Desktop\C SHARP\generic delegate\generic delegate\obj\Debug\generic delegate.pdb

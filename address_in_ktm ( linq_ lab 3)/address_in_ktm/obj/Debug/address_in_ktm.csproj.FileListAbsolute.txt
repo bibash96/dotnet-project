@@ -1,0 +1,8 @@
+C:\Users\BIBASH\Desktop\C SHARP\address_in_ktm\address_in_ktm\bin\Debug\address_in_ktm.exe.config
+C:\Users\BIBASH\Desktop\C SHARP\address_in_ktm\address_in_ktm\bin\Debug\address_in_ktm.exe
+C:\Users\BIBASH\Desktop\C SHARP\address_in_ktm\address_in_ktm\bin\Debug\address_in_ktm.pdb
+C:\Users\BIBASH\Desktop\C SHARP\address_in_ktm\address_in_ktm\obj\Debug\address_in_ktm.csproj.AssemblyReference.cache
+C:\Users\BIBASH\Desktop\C SHARP\address_in_ktm\address_in_ktm\obj\Debug\address_in_ktm.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\Desktop\C SHARP\address_in_ktm\address_in_ktm\obj\Debug\address_in_ktm.exe
+C:\Users\BIBASH\Desktop\C SHARP\address_in_ktm\address_in_ktm\obj\Debug\address_in_ktm.pdb
+C:\Users\BIBASH\Desktop\C SHARP\address_in_ktm\address_in_ktm\obj\Debug\address_in_ktm.exe.config

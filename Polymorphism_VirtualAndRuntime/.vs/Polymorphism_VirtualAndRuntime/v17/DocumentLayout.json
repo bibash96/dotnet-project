@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BIBASH\\Desktop\\C SHARP\\Polymorphism_VirtualAndRuntime\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E351E188-B23E-4B95-A21C-41E23C5FF64A}|Polymorphism_VirtualAndRuntime\\Polymorphism_VirtualAndRuntime.csproj|c:\\users\\bibash\\desktop\\c sharp\\polymorphism_virtualandruntime\\polymorphism_virtualandruntime\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E351E188-B23E-4B95-A21C-41E23C5FF64A}|Polymorphism_VirtualAndRuntime\\Polymorphism_VirtualAndRuntime.csproj|solutionrelative:polymorphism_virtualandruntime\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\BIBASH\\Desktop\\C SHARP\\Polymorphism_VirtualAndRuntime\\Polymorphism_VirtualAndRuntime\\Program.cs",
+              "RelativeDocumentMoniker": "Polymorphism_VirtualAndRuntime\\Program.cs",
+              "ToolTip": "C:\\Users\\BIBASH\\Desktop\\C SHARP\\Polymorphism_VirtualAndRuntime\\Polymorphism_VirtualAndRuntime\\Program.cs",
+              "RelativeToolTip": "Polymorphism_VirtualAndRuntime\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:05:03.656Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

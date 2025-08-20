@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BIBASH\\Desktop\\C SHARP\\LINQ_lab1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B1E1948A-1FB7-4E5F-A004-FD5A6C353FDF}|LINQ_lab1\\LINQ_lab1.csproj|c:\\users\\bibash\\desktop\\c sharp\\linq_lab1\\linq_lab1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1E1948A-1FB7-4E5F-A004-FD5A6C353FDF}|LINQ_lab1\\LINQ_lab1.csproj|solutionrelative:linq_lab1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\BIBASH\\Desktop\\C SHARP\\LINQ_lab1\\LINQ_lab1\\Program.cs",
+              "RelativeDocumentMoniker": "LINQ_lab1\\Program.cs",
+              "ToolTip": "C:\\Users\\BIBASH\\Desktop\\C SHARP\\LINQ_lab1\\LINQ_lab1\\Program.cs",
+              "RelativeToolTip": "LINQ_lab1\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAwwBQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T17:34:47.473Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+C:\Users\BIBASH\source\repos\arreyIn_reverse\arreyIn_reverse\bin\Debug\arreyIn_reverse.exe.config
+C:\Users\BIBASH\source\repos\arreyIn_reverse\arreyIn_reverse\bin\Debug\arreyIn_reverse.exe
+C:\Users\BIBASH\source\repos\arreyIn_reverse\arreyIn_reverse\bin\Debug\arreyIn_reverse.pdb
+C:\Users\BIBASH\source\repos\arreyIn_reverse\arreyIn_reverse\obj\Debug\arreyIn_reverse.csproj.AssemblyReference.cache
+C:\Users\BIBASH\source\repos\arreyIn_reverse\arreyIn_reverse\obj\Debug\arreyIn_reverse.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\source\repos\arreyIn_reverse\arreyIn_reverse\obj\Debug\arreyIn_reverse.exe
+C:\Users\BIBASH\source\repos\arreyIn_reverse\arreyIn_reverse\obj\Debug\arreyIn_reverse.pdb

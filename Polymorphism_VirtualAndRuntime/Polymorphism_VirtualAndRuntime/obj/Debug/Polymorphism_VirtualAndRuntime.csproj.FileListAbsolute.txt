@@ -1,0 +1,7 @@
+C:\Users\BIBASH\Desktop\C SHARP\Polymorphism_VirtualAndRuntime\Polymorphism_VirtualAndRuntime\bin\Debug\Polymorphism_VirtualAndRuntime.exe.config
+C:\Users\BIBASH\Desktop\C SHARP\Polymorphism_VirtualAndRuntime\Polymorphism_VirtualAndRuntime\bin\Debug\Polymorphism_VirtualAndRuntime.exe
+C:\Users\BIBASH\Desktop\C SHARP\Polymorphism_VirtualAndRuntime\Polymorphism_VirtualAndRuntime\bin\Debug\Polymorphism_VirtualAndRuntime.pdb
+C:\Users\BIBASH\Desktop\C SHARP\Polymorphism_VirtualAndRuntime\Polymorphism_VirtualAndRuntime\obj\Debug\Polymorphism_VirtualAndRuntime.csproj.AssemblyReference.cache
+C:\Users\BIBASH\Desktop\C SHARP\Polymorphism_VirtualAndRuntime\Polymorphism_VirtualAndRuntime\obj\Debug\Polymorphism_VirtualAndRuntime.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\Desktop\C SHARP\Polymorphism_VirtualAndRuntime\Polymorphism_VirtualAndRuntime\obj\Debug\Polymorphism_VirtualAndRuntime.exe
+C:\Users\BIBASH\Desktop\C SHARP\Polymorphism_VirtualAndRuntime\Polymorphism_VirtualAndRuntime\obj\Debug\Polymorphism_VirtualAndRuntime.pdb

@@ -1,0 +1,7 @@
+C:\Users\BIBASH\Desktop\C SHARP\divisable_by_3\divisable_by_3\bin\Debug\divisable_by_3.exe.config
+C:\Users\BIBASH\Desktop\C SHARP\divisable_by_3\divisable_by_3\bin\Debug\divisable_by_3.exe
+C:\Users\BIBASH\Desktop\C SHARP\divisable_by_3\divisable_by_3\bin\Debug\divisable_by_3.pdb
+C:\Users\BIBASH\Desktop\C SHARP\divisable_by_3\divisable_by_3\obj\Debug\divisable_by_3.csproj.AssemblyReference.cache
+C:\Users\BIBASH\Desktop\C SHARP\divisable_by_3\divisable_by_3\obj\Debug\divisable_by_3.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\Desktop\C SHARP\divisable_by_3\divisable_by_3\obj\Debug\divisable_by_3.exe
+C:\Users\BIBASH\Desktop\C SHARP\divisable_by_3\divisable_by_3\obj\Debug\divisable_by_3.pdb

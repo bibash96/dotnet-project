@@ -1,0 +1,7 @@
+C:\Users\BIBASH\Desktop\C SHARP\dividedBy_zero\dividedBy_zero\bin\Debug\dividedBy_zero.exe.config
+C:\Users\BIBASH\Desktop\C SHARP\dividedBy_zero\dividedBy_zero\bin\Debug\dividedBy_zero.exe
+C:\Users\BIBASH\Desktop\C SHARP\dividedBy_zero\dividedBy_zero\bin\Debug\dividedBy_zero.pdb
+C:\Users\BIBASH\Desktop\C SHARP\dividedBy_zero\dividedBy_zero\obj\Debug\dividedBy_zero.csproj.AssemblyReference.cache
+C:\Users\BIBASH\Desktop\C SHARP\dividedBy_zero\dividedBy_zero\obj\Debug\dividedBy_zero.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\Desktop\C SHARP\dividedBy_zero\dividedBy_zero\obj\Debug\dividedBy_zero.exe
+C:\Users\BIBASH\Desktop\C SHARP\dividedBy_zero\dividedBy_zero\obj\Debug\dividedBy_zero.pdb

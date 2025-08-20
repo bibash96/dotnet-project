@@ -1,0 +1,7 @@
+C:\Users\BIBASH\Desktop\C SHARP\dictionary\dictionary\bin\Debug\dictionary.exe.config
+C:\Users\BIBASH\Desktop\C SHARP\dictionary\dictionary\bin\Debug\dictionary.exe
+C:\Users\BIBASH\Desktop\C SHARP\dictionary\dictionary\bin\Debug\dictionary.pdb
+C:\Users\BIBASH\Desktop\C SHARP\dictionary\dictionary\obj\Debug\dictionary.csproj.AssemblyReference.cache
+C:\Users\BIBASH\Desktop\C SHARP\dictionary\dictionary\obj\Debug\dictionary.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\Desktop\C SHARP\dictionary\dictionary\obj\Debug\dictionary.exe
+C:\Users\BIBASH\Desktop\C SHARP\dictionary\dictionary\obj\Debug\dictionary.pdb

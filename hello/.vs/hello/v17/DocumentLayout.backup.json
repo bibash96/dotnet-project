@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BIBASH\\source\\repos\\hello\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CFF91DD2-4119-4499-8516-098506849E14}|hello\\hello.csproj|c:\\users\\bibash\\downloads\\odd and even numbers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "odd and even numbers.cs",
+              "DocumentMoniker": "C:\\Users\\BIBASH\\Downloads\\odd and even numbers.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\odd and even numbers.cs",
+              "ToolTip": "C:\\Users\\BIBASH\\Downloads\\odd and even numbers.cs",
+              "RelativeToolTip": "..\\..\\..\\Downloads\\odd and even numbers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T08:15:05.282Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

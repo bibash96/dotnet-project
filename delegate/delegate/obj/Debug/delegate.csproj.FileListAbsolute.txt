@@ -1,0 +1,7 @@
+C:\Users\BIBASH\Desktop\C SHARP\delegate\delegate\bin\Debug\@delegate.exe.config
+C:\Users\BIBASH\Desktop\C SHARP\delegate\delegate\bin\Debug\@delegate.exe
+C:\Users\BIBASH\Desktop\C SHARP\delegate\delegate\bin\Debug\@delegate.pdb
+C:\Users\BIBASH\Desktop\C SHARP\delegate\delegate\obj\Debug\delegate.csproj.AssemblyReference.cache
+C:\Users\BIBASH\Desktop\C SHARP\delegate\delegate\obj\Debug\delegate.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\Desktop\C SHARP\delegate\delegate\obj\Debug\@delegate.exe
+C:\Users\BIBASH\Desktop\C SHARP\delegate\delegate\obj\Debug\@delegate.pdb

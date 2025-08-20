@@ -1,0 +1,7 @@
+C:\Users\BIBASH\source\repos\sumOFallElements\sumOFallElements\bin\Debug\sumOFallElements.exe.config
+C:\Users\BIBASH\source\repos\sumOFallElements\sumOFallElements\bin\Debug\sumOFallElements.exe
+C:\Users\BIBASH\source\repos\sumOFallElements\sumOFallElements\bin\Debug\sumOFallElements.pdb
+C:\Users\BIBASH\source\repos\sumOFallElements\sumOFallElements\obj\Debug\sumOFallElements.csproj.AssemblyReference.cache
+C:\Users\BIBASH\source\repos\sumOFallElements\sumOFallElements\obj\Debug\sumOFallElements.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\source\repos\sumOFallElements\sumOFallElements\obj\Debug\sumOFallElements.exe
+C:\Users\BIBASH\source\repos\sumOFallElements\sumOFallElements\obj\Debug\sumOFallElements.pdb

@@ -1,0 +1,8 @@
+C:\Users\BIBASH\Desktop\C SHARP\Encapsulation\Encapsulation\obj\Debug\Encapsulation.csproj.AssemblyReference.cache
+C:\Users\BIBASH\Desktop\C SHARP\Encapsulation\Encapsulation\obj\Debug\Encapsulation.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\Desktop\C SHARP\Encapsulation\Encapsulation\bin\Debug\Encapsulation.exe.config
+C:\Users\BIBASH\Desktop\C SHARP\Encapsulation\Encapsulation\bin\Debug\Encapsulation.exe
+C:\Users\BIBASH\Desktop\C SHARP\Encapsulation\Encapsulation\bin\Debug\Encapsulation.pdb
+C:\Users\BIBASH\Desktop\C SHARP\Encapsulation\Encapsulation\obj\Debug\Encapsulation.exe
+C:\Users\BIBASH\Desktop\C SHARP\Encapsulation\Encapsulation\obj\Debug\Encapsulation.pdb
+C:\Users\BIBASH\Desktop\C SHARP\Encapsulation\Encapsulation\obj\Debug\Encapsulation.exe.config

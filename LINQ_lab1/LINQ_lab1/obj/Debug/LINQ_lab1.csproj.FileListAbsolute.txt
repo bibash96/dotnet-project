@@ -1,0 +1,8 @@
+C:\Users\BIBASH\Desktop\C SHARP\LINQ_lab1\LINQ_lab1\bin\Debug\LINQ_lab1.exe.config
+C:\Users\BIBASH\Desktop\C SHARP\LINQ_lab1\LINQ_lab1\bin\Debug\LINQ_lab1.exe
+C:\Users\BIBASH\Desktop\C SHARP\LINQ_lab1\LINQ_lab1\bin\Debug\LINQ_lab1.pdb
+C:\Users\BIBASH\Desktop\C SHARP\LINQ_lab1\LINQ_lab1\obj\Debug\LINQ_lab1.csproj.AssemblyReference.cache
+C:\Users\BIBASH\Desktop\C SHARP\LINQ_lab1\LINQ_lab1\obj\Debug\LINQ_lab1.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\Desktop\C SHARP\LINQ_lab1\LINQ_lab1\obj\Debug\LINQ_lab1.exe
+C:\Users\BIBASH\Desktop\C SHARP\LINQ_lab1\LINQ_lab1\obj\Debug\LINQ_lab1.pdb
+C:\Users\BIBASH\Desktop\C SHARP\LINQ_lab1\LINQ_lab1\obj\Debug\LINQ_lab1.exe.config

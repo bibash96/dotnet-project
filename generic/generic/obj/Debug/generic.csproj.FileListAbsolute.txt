@@ -1,0 +1,8 @@
+C:\Users\BIBASH\Desktop\C SHARP\generic\generic\bin\Debug\generic.exe.config
+C:\Users\BIBASH\Desktop\C SHARP\generic\generic\bin\Debug\generic.exe
+C:\Users\BIBASH\Desktop\C SHARP\generic\generic\bin\Debug\generic.pdb
+C:\Users\BIBASH\Desktop\C SHARP\generic\generic\obj\Debug\generic.csproj.AssemblyReference.cache
+C:\Users\BIBASH\Desktop\C SHARP\generic\generic\obj\Debug\generic.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\Desktop\C SHARP\generic\generic\obj\Debug\generic.exe
+C:\Users\BIBASH\Desktop\C SHARP\generic\generic\obj\Debug\generic.pdb
+C:\Users\BIBASH\Desktop\C SHARP\generic\generic\obj\Debug\generic.exe.config

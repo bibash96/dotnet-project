@@ -1,0 +1,8 @@
+C:\Users\BIBASH\Desktop\C SHARP\primeNumber\primeNumber\bin\Debug\primeNumber.exe.config
+C:\Users\BIBASH\Desktop\C SHARP\primeNumber\primeNumber\bin\Debug\primeNumber.exe
+C:\Users\BIBASH\Desktop\C SHARP\primeNumber\primeNumber\bin\Debug\primeNumber.pdb
+C:\Users\BIBASH\Desktop\C SHARP\primeNumber\primeNumber\obj\Debug\primeNumber.csproj.AssemblyReference.cache
+C:\Users\BIBASH\Desktop\C SHARP\primeNumber\primeNumber\obj\Debug\primeNumber.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\Desktop\C SHARP\primeNumber\primeNumber\obj\Debug\primeNumber.exe
+C:\Users\BIBASH\Desktop\C SHARP\primeNumber\primeNumber\obj\Debug\primeNumber.pdb
+C:\Users\BIBASH\Desktop\C SHARP\primeNumber\primeNumber\obj\Debug\primeNumber.exe.config

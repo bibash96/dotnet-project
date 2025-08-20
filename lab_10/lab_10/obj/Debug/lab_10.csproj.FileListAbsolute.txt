@@ -1,0 +1,8 @@
+C:\Users\BIBASH\Desktop\C SHARP\lab_10\lab_10\bin\Debug\lab_10.exe.config
+C:\Users\BIBASH\Desktop\C SHARP\lab_10\lab_10\bin\Debug\lab_10.exe
+C:\Users\BIBASH\Desktop\C SHARP\lab_10\lab_10\bin\Debug\lab_10.pdb
+C:\Users\BIBASH\Desktop\C SHARP\lab_10\lab_10\obj\Debug\lab_10.csproj.AssemblyReference.cache
+C:\Users\BIBASH\Desktop\C SHARP\lab_10\lab_10\obj\Debug\lab_10.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\Desktop\C SHARP\lab_10\lab_10\obj\Debug\lab_10.exe
+C:\Users\BIBASH\Desktop\C SHARP\lab_10\lab_10\obj\Debug\lab_10.pdb
+C:\Users\BIBASH\Desktop\C SHARP\lab_10\lab_10\obj\Debug\lab_10.exe.config

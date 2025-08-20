@@ -1,0 +1,7 @@
+C:\Users\BIBASH\Desktop\C SHARP\5_factorial\5_factorial\bin\Debug\5_factorial.exe.config
+C:\Users\BIBASH\Desktop\C SHARP\5_factorial\5_factorial\bin\Debug\5_factorial.exe
+C:\Users\BIBASH\Desktop\C SHARP\5_factorial\5_factorial\bin\Debug\5_factorial.pdb
+C:\Users\BIBASH\Desktop\C SHARP\5_factorial\5_factorial\obj\Debug\5_factorial.csproj.AssemblyReference.cache
+C:\Users\BIBASH\Desktop\C SHARP\5_factorial\5_factorial\obj\Debug\5_factorial.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\Desktop\C SHARP\5_factorial\5_factorial\obj\Debug\5_factorial.exe
+C:\Users\BIBASH\Desktop\C SHARP\5_factorial\5_factorial\obj\Debug\5_factorial.pdb

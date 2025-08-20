@@ -1,0 +1,7 @@
+C:\Users\BIBASH\source\repos\replace_Negative_number Aszero\replace_Negative_number Aszero\bin\Debug\replace_Negative_number Aszero.exe.config
+C:\Users\BIBASH\source\repos\replace_Negative_number Aszero\replace_Negative_number Aszero\bin\Debug\replace_Negative_number Aszero.exe
+C:\Users\BIBASH\source\repos\replace_Negative_number Aszero\replace_Negative_number Aszero\bin\Debug\replace_Negative_number Aszero.pdb
+C:\Users\BIBASH\source\repos\replace_Negative_number Aszero\replace_Negative_number Aszero\obj\Debug\replace_Negative_number Aszero.csproj.AssemblyReference.cache
+C:\Users\BIBASH\source\repos\replace_Negative_number Aszero\replace_Negative_number Aszero\obj\Debug\replace_Negative_number Aszero.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\source\repos\replace_Negative_number Aszero\replace_Negative_number Aszero\obj\Debug\replace_Negative_number Aszero.exe
+C:\Users\BIBASH\source\repos\replace_Negative_number Aszero\replace_Negative_number Aszero\obj\Debug\replace_Negative_number Aszero.pdb

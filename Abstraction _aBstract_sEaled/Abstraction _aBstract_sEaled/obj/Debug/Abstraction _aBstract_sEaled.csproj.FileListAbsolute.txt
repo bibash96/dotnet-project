@@ -1,0 +1,8 @@
+C:\Users\BIBASH\Desktop\C SHARP\Abstraction _aBstract_sEaled\Abstraction _aBstract_sEaled\bin\Debug\Abstraction _aBstract_sEaled.exe.config
+C:\Users\BIBASH\Desktop\C SHARP\Abstraction _aBstract_sEaled\Abstraction _aBstract_sEaled\bin\Debug\Abstraction _aBstract_sEaled.exe
+C:\Users\BIBASH\Desktop\C SHARP\Abstraction _aBstract_sEaled\Abstraction _aBstract_sEaled\bin\Debug\Abstraction _aBstract_sEaled.pdb
+C:\Users\BIBASH\Desktop\C SHARP\Abstraction _aBstract_sEaled\Abstraction _aBstract_sEaled\obj\Debug\Abstraction _aBstract_sEaled.csproj.AssemblyReference.cache
+C:\Users\BIBASH\Desktop\C SHARP\Abstraction _aBstract_sEaled\Abstraction _aBstract_sEaled\obj\Debug\Abstraction _aBstract_sEaled.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\Desktop\C SHARP\Abstraction _aBstract_sEaled\Abstraction _aBstract_sEaled\obj\Debug\Abstraction _aBstract_sEaled.exe
+C:\Users\BIBASH\Desktop\C SHARP\Abstraction _aBstract_sEaled\Abstraction _aBstract_sEaled\obj\Debug\Abstraction _aBstract_sEaled.pdb
+C:\Users\BIBASH\Desktop\C SHARP\Abstraction _aBstract_sEaled\Abstraction _aBstract_sEaled\obj\Debug\Abstraction _aBstract_sEaled.exe.config

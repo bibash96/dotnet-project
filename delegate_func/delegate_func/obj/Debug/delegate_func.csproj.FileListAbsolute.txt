@@ -1,0 +1,7 @@
+C:\Users\BIBASH\Desktop\C SHARP\delegate_func\delegate_func\bin\Debug\delegate_func.exe.config
+C:\Users\BIBASH\Desktop\C SHARP\delegate_func\delegate_func\bin\Debug\delegate_func.exe
+C:\Users\BIBASH\Desktop\C SHARP\delegate_func\delegate_func\bin\Debug\delegate_func.pdb
+C:\Users\BIBASH\Desktop\C SHARP\delegate_func\delegate_func\obj\Debug\delegate_func.csproj.AssemblyReference.cache
+C:\Users\BIBASH\Desktop\C SHARP\delegate_func\delegate_func\obj\Debug\delegate_func.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\Desktop\C SHARP\delegate_func\delegate_func\obj\Debug\delegate_func.exe
+C:\Users\BIBASH\Desktop\C SHARP\delegate_func\delegate_func\obj\Debug\delegate_func.pdb

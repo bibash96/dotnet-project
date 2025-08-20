@@ -1,0 +1,8 @@
+C:\Users\BIBASH\Desktop\C SHARP\io-exception\io-exception\bin\Debug\io-exception.exe.config
+C:\Users\BIBASH\Desktop\C SHARP\io-exception\io-exception\bin\Debug\io-exception.exe
+C:\Users\BIBASH\Desktop\C SHARP\io-exception\io-exception\bin\Debug\io-exception.pdb
+C:\Users\BIBASH\Desktop\C SHARP\io-exception\io-exception\obj\Debug\io-exception.csproj.AssemblyReference.cache
+C:\Users\BIBASH\Desktop\C SHARP\io-exception\io-exception\obj\Debug\io-exception.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\Desktop\C SHARP\io-exception\io-exception\obj\Debug\io-exception.exe
+C:\Users\BIBASH\Desktop\C SHARP\io-exception\io-exception\obj\Debug\io-exception.pdb
+C:\Users\BIBASH\Desktop\C SHARP\io-exception\io-exception\obj\Debug\io-exception.exe.config

@@ -1,0 +1,7 @@
+C:\Users\BIBASH\Desktop\C SHARP\arrayTypeMismatch_excepetion\arrayTypeMismatch_excepetion\obj\Debug\arrayTypeMismatch_excepetion.csproj.AssemblyReference.cache
+C:\Users\BIBASH\Desktop\C SHARP\arrayTypeMismatch_excepetion\arrayTypeMismatch_excepetion\obj\Debug\arrayTypeMismatch_excepetion.csproj.CoreCompileInputs.cache
+C:\Users\BIBASH\Desktop\C SHARP\arrayTypeMismatch_excepetion\arrayTypeMismatch_excepetion\bin\Debug\arrayTypeMismatch_excepetion.exe.config
+C:\Users\BIBASH\Desktop\C SHARP\arrayTypeMismatch_excepetion\arrayTypeMismatch_excepetion\bin\Debug\arrayTypeMismatch_excepetion.exe
+C:\Users\BIBASH\Desktop\C SHARP\arrayTypeMismatch_excepetion\arrayTypeMismatch_excepetion\bin\Debug\arrayTypeMismatch_excepetion.pdb
+C:\Users\BIBASH\Desktop\C SHARP\arrayTypeMismatch_excepetion\arrayTypeMismatch_excepetion\obj\Debug\arrayTypeMismatch_excepetion.exe
+C:\Users\BIBASH\Desktop\C SHARP\arrayTypeMismatch_excepetion\arrayTypeMismatch_excepetion\obj\Debug\arrayTypeMismatch_excepetion.pdb
